@@ -5,6 +5,21 @@
 		<meta name="viewport" content="width=device-width, initial-scale=1">
 		<meta name="description" content="">
 		<title>Page Title</title>
+        <style>
+            .hse-levels-alt-grid { font-family: 'HSE Sans', Arial, sans-serif; width: 100%; color: #17345b; box-sizing: border-box; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
+            .hse-levels-alt-card { background: linear-gradient(180deg, #ffffff 0%, #f7f9fc 100%); position: relative; display: flex; flex-direction: column; gap: 14px; min-width: 0; padding: 26px; border: 1.5px solid #E5E5E5; border-radius: 5px; background: var(--surface); color: inherit; text-decoration: none; transition: border-color 0.22s ease, box-shadow 0.22s ease, transform 0.22s ease; }
+            .hse-levels-alt-card:hover, .hse-levels-alt-card:focus-visible { transform: translateY(-2px); box-shadow: 0 10px 24px #17345b20; border-color: #0D49B7; color: inherit; text-decoration: none; }
+            .hse-levels-alt-card:focus-visible { outline: 2px solid var(--accent); outline-offset: -3px; }
+            .hse-levels-alt-card-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+            .hse-levels-alt-card-title { margin: 0; font-size: clamp(20px, 2.4vw, 28px); font-weight: 600; line-height: 1.15; color: var(--accent); overflow-wrap: anywhere; }
+            .hse-levels-alt-badge { flex: 0 0 auto; border-radius: 16px; padding: 6px 12px; background: #EEF4FB; color: #01326F; font-size: 14px; font-weight: 600; white-space: nowrap; }
+            .hse-levels-alt-card-text { margin: 0; font-size: 16px; line-height: 1.5; }
+            .hse-levels-alt-meta { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; }
+            .hse-levels-alt-pill { display: inline-block; padding: 5px 10px; border-radius: 16px; font-size: 13px; background-color: #DEEDFF; line-height: 32px; min-height: 32px; font-weight:bold; }
+            @media (max-width: 700px) { .hse-levels-alt-grid { grid-template-columns: 1fr; } .hse-levels-alt-card { padding: 20px; } }
+            @media (max-width: 360px) { .hse-levels-alt-card-top { flex-wrap: wrap; } .hse-levels-alt-pill{line-height: 32px; min-height: 32px;} }
+            @media (prefers-reduced-motion: reduce) { .hse-levels-alt-card { transition: none; } .hse-levels-alt-card:hover, .hse-levels-alt-card:focus-visible { transform: none; } }
+        </style>
 	</head>
 	<body>
         <div class="hse-levels-alt-grid">
